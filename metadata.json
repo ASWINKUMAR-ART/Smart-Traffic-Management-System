@@ -1,0 +1,7 @@
+{
+  "name": "Smart Traffic System all in one",
+  "description": "A dashboard and citizen portal for a smart traffic management system, providing real-time monitoring, incident reporting, and route optimization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
